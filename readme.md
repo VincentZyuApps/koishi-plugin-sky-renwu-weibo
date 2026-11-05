@@ -132,7 +132,7 @@ scripts/
 
 `weibo_cookie.private.txt`、`latest.debug.log` 和 `.browser-profile` 都包含隐私信息，不要发给别人，也不要提交到 Git。
 
-![微博 Cookie 脚本示例](./docs/images/example.get-weibo-cookie-via-python.png)
+![微博 Cookie 脚本示例](https://cdn.jsdelivr.net/gh/VincentZyuApps/koishi-plugin-sky-renwu-weibo@main/docs/images/example.get-weibo-cookie-via-python.png)
 
 ## 💬 被动指令输出方式
 
@@ -189,9 +189,9 @@ Cron、Console 立即推送和管理员测试指令都属于主动场景。每�
 
 ### 🖼️ 效果预览
 
-![Puppeteer 卡片图预览](./docs/images/preview/preview.puppeteer-image.png)
+![Puppeteer 卡片图预览](https://cdn.jsdelivr.net/gh/VincentZyuApps/koishi-plugin-sky-renwu-weibo@main/docs/images/preview/preview.puppeteer-image.png)
 
-![QQ Markdown 按钮预览](./docs/images/preview/preview.qq-markdown.json-button.png)
+![QQ Markdown 按钮预览](https://cdn.jsdelivr.net/gh/VincentZyuApps/koishi-plugin-sky-renwu-weibo@main/docs/images/preview/preview.qq-markdown.json-button.png)
 
 ## 🔧 配置项
 
